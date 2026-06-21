@@ -1,0 +1,32 @@
+[
+  {
+    "image_name": "test1.jpeg",
+    "violation_type": "no_helmet",
+    "confidence": 0.91,
+    "bbox": [50, 50, 500, 400]
+  },
+  {
+    "image_name": "test2.jpeg",
+    "violation_type": "no_helmet",
+    "confidence": 0.88,
+    "bbox": [60, 40, 520, 410]
+  },
+  {
+    "image_name": "test3.jpeg",
+    "violation_type": "no_helmet",
+    "confidence": 0.86,
+    "bbox": [40, 60, 480, 380]
+  },
+  {
+    "image_name": "test4.jpeg",
+    "violation_type": "no_helmet",
+    "confidence": 0.90,
+    "bbox": [55, 65, 510, 390]
+  },
+  {
+    "image_name": "test5.jpeg",
+    "violation_type": "no_helmet",
+    "confidence": 0.87,
+    "bbox": [45, 55, 495, 385]
+  }
+]
